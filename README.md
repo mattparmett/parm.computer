@@ -11,7 +11,7 @@ npm run preview   # serves dist/
 
 ## Layout
 
-- `src/pages/index.astro`: landing page (hero + View Projects). The dashed box is a placeholder for the Ratthew illustration.
+- `src/pages/index.astro`: landing page (hero + View Projects) with the Ratthew portrait (`public/images/ratthew.jpg`, a 900px copy of `assets/ratthew-original.png`).
 - `src/pages/projects/index.astro`: project list, grouped by each project's first platform.
 - `src/pages/projects/[slug].astro`: one page per project.
 - `src/content/projects/*.md`: one file per project. The filename is the URL slug. Frontmatter:
