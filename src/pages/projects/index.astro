@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { PLATFORMS } from '../../content.config';
+
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+
+// Each project appears in the section for its first platform.
+const sections = PLATFORMS.map((platform) => ({
+  platform,
+  items: projects.filter((p) => p.data.platforms[0] === platform),
+})).filter((s) => s.items.length > 0);
+
+const specimen = (id: string) => String(projects.findIndex((p) => p.id === id) + 1).padStart(3, '0');
+---
+
+<Base title="Projects" description="Everything that has come out of Parm Labs so far.">
+  <section class="page-intro">
+    <p class="eyebrow">Lab inventory</p>
+    <h1>Projects</h1>
+    <p class="lede">Everything that has made it off the workbench so far, sorted by where it runs.</p>
+  </section>
+
+  {sections.map(({ platform, items }) => (
+    <section class="platform-section">
+      <h2>{platform}</h2>
+      <ul class="project-grid">
+        {items.map((p) => (
+          <li>
+            <a class="project-card" href={`/projects/${p.id}/`}>
+              <span class="specimen">Specimen #{specimen(p.id)}</span>
+              <h3>{p.data.title}</h3>
+              <p>{p.data.tagline}</p>
+              <span class="meta">
+                {p.data.platforms.join(' · ')}
+                <span class={`status status-${p.data.status.toLowerCase().replaceAll(' ', '-')}`}>{p.data.status}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

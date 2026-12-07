@@ -1,0 +1,10 @@
+---
+title: Mille Bornes
+tagline: The classic French road-race card game, on the big screen.
+platforms: [Apple TV]
+order: 32
+---
+
+An Apple TV version of the classic French road-race card game for two players, styled after the 1960 bilingual US edition. The TV shows both driving zones: miles, hazards, speed limits and safeties. Each player holds their hand on their phone.
+
+Cards you can't play are dimmed with an explanation ("You need a Roll card before you can drive"), and hazards and safeties pop up on the TV with a horn or a fanfare. The full 106-card deck and rules are included.
