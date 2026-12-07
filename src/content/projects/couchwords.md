@@ -2,6 +2,9 @@
 title: Couch Words
 tagline: A crossword tile game with your phone as the tile rack.
 platforms: [Apple TV]
+icon:
+  back: /icons/couchwords-back.png
+  front: /icons/couchwords-front.png
 order: 31
 ---
 

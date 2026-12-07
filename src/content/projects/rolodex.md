@@ -2,6 +2,7 @@
 title: Rolodex
 tagline: A personal CRM for remembering to keep in touch.
 platforms: [iPhone]
+icon: /icons/rolodex.png
 order: 14
 status: On the bench
 ---

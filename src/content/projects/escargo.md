@@ -2,6 +2,7 @@
 title: Escar-Go
 tagline: Trip planning at a gastropod's pace.
 platforms: [iPhone]
+icon: /icons/escargo.png
 order: 18
 status: Archived
 ---

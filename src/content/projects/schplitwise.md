@@ -2,6 +2,7 @@
 title: Schplitwise
 tagline: Who owes whom, settled.
 platforms: [iPhone]
+icon: /icons/schplitwise.png
 order: 17
 status: Archived
 ---

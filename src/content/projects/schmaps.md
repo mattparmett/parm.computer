@@ -2,6 +2,7 @@
 title: Schmaps
 tagline: Every place you've ever meant to go, finally searchable.
 platforms: [iPhone, Mac, Home Server]
+icon: /icons/schmaps.png
 order: 2
 ---
 

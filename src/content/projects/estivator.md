@@ -2,6 +2,7 @@
 title: Estivator
 tagline: A read-it-later service that keeps articles for good.
 platforms: [Home Server]
+icon: /icons/estivator.png
 order: 5
 ---
 

@@ -2,6 +2,9 @@
 title: Mille Bornes
 tagline: The classic French road-race card game, on the big screen.
 platforms: [Apple TV]
+icon:
+  back: /icons/millebornes-back.png
+  front: /icons/millebornes-front.png
 order: 32
 ---
 

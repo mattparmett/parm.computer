@@ -2,6 +2,7 @@
 title: SchnapChat
 tagline: Disappearing photos, but make it in-house.
 platforms: [iPhone]
+icon: /icons/schnapchat.png
 order: 16
 ---
 

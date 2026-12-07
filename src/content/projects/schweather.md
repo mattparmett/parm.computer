@@ -2,6 +2,7 @@
 title: Schweather
 tagline: The weather, without the clutter.
 platforms: [iPhone]
+icon: /icons/schweather.png
 order: 15
 ---
 

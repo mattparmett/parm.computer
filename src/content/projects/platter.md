@@ -2,6 +2,7 @@
 title: Platter
 tagline: A record collection, served on a Mac.
 platforms: [Mac]
+icon: /icons/platter.png
 order: 20
 ---
 

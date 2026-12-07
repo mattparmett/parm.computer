@@ -2,6 +2,9 @@
 title: Pineapplegrams
 tagline: A tropical, no-turns word race for the living room.
 platforms: [Apple TV]
+icon:
+  back: /icons/pineapplegrams-back.png
+  front: /icons/pineapplegrams-front.png
 order: 30
 ---
 

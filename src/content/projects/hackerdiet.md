@@ -2,6 +2,7 @@
 title: HackerDiet
 tagline: Weight tracking that watches the trend, not the noise.
 platforms: [iPhone]
+icon: /icons/hackerdiet.png
 order: 13
 ---
 

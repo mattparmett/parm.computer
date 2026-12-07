@@ -2,6 +2,7 @@
 title: Snarchive
 tagline: Reddit saves, archived before they vanish.
 platforms: [Home Server]
+icon: /icons/snarchive.png
 order: 6
 ---
 

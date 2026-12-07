@@ -2,6 +2,7 @@
 title: DogEar
 tagline: A reading log for books read, being read and wished for.
 platforms: [iPhone]
+icon: /icons/dogear.png
 order: 12
 ---
 

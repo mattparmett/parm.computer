@@ -2,6 +2,7 @@
 title: Gastropod
 tagline: A recipe box that lives on the home server and in your pocket.
 platforms: [iPhone, Mac, Home Server]
+icon: /icons/gastropod.png
 order: 1
 ---
 
