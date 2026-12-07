@@ -1,5 +1,5 @@
 ---
-title: The Royal Game of Ur
+title: The Game of Ur
 tagline: A 4,500-year-old board game, now with a Siri Remote.
 platforms: [Apple TV]
 icon:
