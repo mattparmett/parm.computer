@@ -1,6 +1,6 @@
 ---
 title: Schweather
-tagline: The weather, without the clutter.
+tagline: A minimal weather app.
 platforms: [iPhone]
 icon: /icons/schweather.png
 order: 15

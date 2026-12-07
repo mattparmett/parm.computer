@@ -1,6 +1,6 @@
 ---
 title: Pineapplegrams
-tagline: A tropical, no-turns word race for the living room.
+tagline: A real-time word game for Apple TV, played with phones.
 platforms: [Apple TV]
 icon:
   back: /icons/pineapplegrams-back.png

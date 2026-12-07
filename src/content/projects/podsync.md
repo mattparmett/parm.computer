@@ -1,6 +1,6 @@
 ---
 title: PodSync
-tagline: Podcasts on an iPod, the way they used to be.
+tagline: A menu-bar app that syncs podcasts to a classic iPod.
 platforms: [Mac]
 order: 21
 ---

@@ -1,6 +1,6 @@
 ---
 title: Dictaphone
-tagline: A voice notepad you talk to like a phone call.
+tagline: A voice notepad that writes and edits notes as you talk.
 platforms: [iPhone]
 order: 10
 status: In trials

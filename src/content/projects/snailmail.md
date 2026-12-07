@@ -1,6 +1,6 @@
 ---
 title: SnailMail
-tagline: Package tracking, at whatever pace your packages move.
+tagline: A package delivery tracker.
 platforms: [iPhone]
 order: 11
 ---

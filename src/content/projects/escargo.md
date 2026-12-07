@@ -1,6 +1,6 @@
 ---
 title: Escar-Go
-tagline: Trip planning at a gastropod's pace.
+tagline: A trip planner for flights, lodging and reservations.
 platforms: [iPhone]
 icon: /icons/escargo.png
 order: 18

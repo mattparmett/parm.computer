@@ -1,6 +1,6 @@
 ---
 title: Schmeme
-tagline: A single-slot meme server. One image. Always the current one.
+tagline: A server that displays the most recently uploaded image.
 platforms: [Home Server]
 order: 7
 ---

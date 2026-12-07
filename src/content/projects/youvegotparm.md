@@ -1,6 +1,6 @@
 ---
 title: You've Got Parm
-tagline: A modern, good-looking terminal email client.
+tagline: A terminal email client for Fastmail.
 platforms: [Home Server]
 order: 8
 status: In trials

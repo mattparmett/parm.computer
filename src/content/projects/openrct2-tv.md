@@ -1,6 +1,6 @@
 ---
 title: OpenRCT2 for Apple TV
-tagline: A theme park sim, running natively on the living-room TV.
+tagline: A port of OpenRCT2 to Apple TV.
 platforms: [Apple TV]
 order: 34
 status: On the bench

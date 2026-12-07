@@ -1,6 +1,6 @@
 ---
 title: The Game of Ur
-tagline: A 4,500-year-old board game, now with a Siri Remote.
+tagline: The ancient board game for Apple TV, played with phones.
 platforms: [Apple TV]
 icon:
   back: /icons/ur-back.png

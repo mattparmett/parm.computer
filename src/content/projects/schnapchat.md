@@ -1,6 +1,6 @@
 ---
 title: SchnapChat
-tagline: Disappearing photos, but make it in-house.
+tagline: A photo and video messaging app.
 platforms: [iPhone]
 icon: /icons/schnapchat.png
 order: 16

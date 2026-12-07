@@ -1,6 +1,6 @@
 ---
 title: Platter
-tagline: A record collection, served on a Mac.
+tagline: A Mac app for browsing your Discogs record collection.
 platforms: [Mac]
 icon: /icons/platter.png
 order: 20

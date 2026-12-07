@@ -1,6 +1,6 @@
 ---
 title: Snarchive
-tagline: Reddit saves, archived before they vanish.
+tagline: A service that archives your saved Reddit posts.
 platforms: [Home Server]
 icon: /icons/snarchive.png
 order: 6

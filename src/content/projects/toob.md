@@ -1,6 +1,6 @@
 ---
 title: Toob
-tagline: A watch list for everything you mean to watch.
+tagline: A watch list for shows and movies.
 platforms: [iPhone]
 icon: /icons/toob.png
 order: 19

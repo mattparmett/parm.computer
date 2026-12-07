@@ -1,6 +1,6 @@
 ---
 title: DogEar
-tagline: A reading log for books read, being read and wished for.
+tagline: A reading tracker for your books, wishlist and yearly goal.
 platforms: [iPhone]
 icon: /icons/dogear.png
 order: 12

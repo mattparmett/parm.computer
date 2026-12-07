@@ -1,6 +1,6 @@
 ---
 title: Schmaps
-tagline: Every place you've ever meant to go, finally searchable.
+tagline: A saved-places app for iPhone and Mac with a self-hosted sync server.
 platforms: [iPhone, Mac, Home Server]
 icon: /icons/schmaps.png
 order: 2

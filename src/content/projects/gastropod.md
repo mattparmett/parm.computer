@@ -1,6 +1,6 @@
 ---
 title: Gastropod
-tagline: A recipe box that lives on the home server and in your pocket.
+tagline: A recipe manager for iPhone and Mac with a self-hosted sync server.
 platforms: [iPhone, Mac, Home Server]
 icon: /icons/gastropod.png
 order: 1

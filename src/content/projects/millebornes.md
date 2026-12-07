@@ -1,6 +1,6 @@
 ---
 title: Mille Bornes
-tagline: The classic French road-race card game, on the big screen.
+tagline: The French road-race card game for Apple TV, played with phones.
 platforms: [Apple TV]
 icon:
   back: /icons/millebornes-back.png

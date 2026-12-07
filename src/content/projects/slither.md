@@ -1,6 +1,6 @@
 ---
 title: Slither
-tagline: A self-hosted travel itinerary keeper.
+tagline: A self-hosted travel itinerary manager.
 platforms: [Home Server]
 order: 3
 ---

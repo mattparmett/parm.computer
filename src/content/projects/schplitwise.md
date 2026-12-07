@@ -1,6 +1,6 @@
 ---
 title: Schplitwise
-tagline: Who owes whom, settled.
+tagline: A shared expense tracker.
 platforms: [iPhone]
 icon: /icons/schplitwise.png
 order: 17

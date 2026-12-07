@@ -1,6 +1,6 @@
 ---
 title: PGLBase
-tagline: Double-entry accounting for one, synced everywhere.
+tagline: A double-entry accounting app for Mac and iPhone.
 platforms: [Mac, iPhone]
 order: 22
 status: On the bench

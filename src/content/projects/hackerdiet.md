@@ -1,6 +1,6 @@
 ---
 title: HackerDiet
-tagline: Weight tracking that watches the trend, not the noise.
+tagline: A weight tracker that charts your trend line.
 platforms: [iPhone]
 icon: /icons/hackerdiet.png
 order: 13

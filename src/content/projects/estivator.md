@@ -1,6 +1,6 @@
 ---
 title: Estivator
-tagline: A read-it-later service that keeps articles for good.
+tagline: A self-hosted read-it-later service.
 platforms: [Home Server]
 icon: /icons/estivator.png
 order: 5

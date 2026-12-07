@@ -1,6 +1,6 @@
 ---
 title: Kindling
-tagline: A jailbroken 2014 Kindle, reborn as a household dashboard.
+tagline: A weather and bus-arrival dashboard for an old Kindle.
 platforms: [Home Server]
 order: 4
 ---

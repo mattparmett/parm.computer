@@ -1,6 +1,6 @@
 ---
 title: Rolodex
-tagline: A personal CRM for remembering to keep in touch.
+tagline: A personal CRM for tracking who you talk to and when.
 platforms: [iPhone]
 icon: /icons/rolodex.png
 order: 14
