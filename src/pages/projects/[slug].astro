@@ -15,12 +15,10 @@ const { Content } = await render(project);
 <Base title={project.data.title} description={project.data.tagline}>
   <article class="project">
     <a class="back" href="/projects/">← All projects</a>
+    <p class="eyebrow">{project.data.platforms.join(' · ')} · {project.data.status}</p>
     <header class="project-header">
       {project.data.icon && <AppIcon icon={project.data.icon} class="detail-icon" />}
-      <div>
-        <p class="eyebrow">{project.data.platforms.join(' · ')} · {project.data.status}</p>
-        <h1>{project.data.title}</h1>
-      </div>
+      <h1>{project.data.title}</h1>
     </header>
     <p class="lede">{project.data.tagline}</p>
     <div class="prose">
