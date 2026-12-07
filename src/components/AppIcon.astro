@@ -1,0 +1,18 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  icon: CollectionEntry<'projects'>['data']['icon'];
+  class?: string;
+}
+
+const { icon, class: className = '' } = Astro.props;
+---
+
+{typeof icon === 'string' && <img class={`app-icon ${className}`} src={icon} alt="" />}
+{typeof icon === 'object' && (
+  <span class={`app-icon app-icon-tv ${className}`} aria-hidden="true">
+    <img src={icon.back} alt="" />
+    <img src={icon.front} alt="" />
+  </span>
+)}

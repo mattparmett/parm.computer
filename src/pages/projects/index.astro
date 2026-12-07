@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import AppIcon from '../../components/AppIcon.astro';
 import { PLATFORMS } from '../../content.config';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
@@ -28,15 +29,7 @@ const specimen = (id: string) => String(projects.findIndex((p) => p.id === id) +
         {items.map((p) => (
           <li>
             <a class={`project-card${p.data.icon ? ' has-icon' : ''}`} href={`/projects/${p.id}/`}>
-              {typeof p.data.icon === 'string' && (
-                <img class="card-icon" src={p.data.icon} alt="" width="56" height="56" loading="lazy" />
-              )}
-              {typeof p.data.icon === 'object' && (
-                <span class="card-icon card-icon-tv" aria-hidden="true">
-                  <img src={p.data.icon.back} alt="" loading="lazy" />
-                  <img src={p.data.icon.front} alt="" loading="lazy" />
-                </span>
-              )}
+              {p.data.icon && <AppIcon icon={p.data.icon} class="card-icon" />}
               <span class="specimen">Specimen #{specimen(p.id)}</span>
               <h3>{p.data.title}</h3>
               <p>{p.data.tagline}</p>
