@@ -25,4 +25,4 @@ Drop a new Markdown file in `src/content/projects/` with the frontmatter above. 
 
 ## Deploying
 
-`npm run build` and upload `dist/` to any static host (e.g. Porkbun static hosting, or serve it from the home server's Caddy and point the domain's DNS there).
+Pushing to `main` deploys automatically: `.github/workflows/deploy.yml` builds the site and publishes `dist/` to GitHub Pages. `public/CNAME` keeps the custom domain (parm.computer) attached; DNS is at Porkbun.
