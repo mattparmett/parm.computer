@@ -8,6 +8,6 @@ icon:
 order: 32
 ---
 
-An Apple TV version of the classic French road-race card game for two players, styled after the 1960 bilingual US edition. The TV shows both driving zones: miles, hazards, speed limits and safeties. Each player holds their hand on their phone.
+The French road-race card game for two players on Apple TV, styled after the 1960 US edition. The TV shows both players' mileage, hazards, speed limits and safeties. Each player's hand is on their phone.
 
-Cards you can't play are dimmed with an explanation ("You need a Roll card before you can drive"), and hazards and safeties pop up on the TV with a horn or a fanfare. The full 106-card deck and rules are included.
+Cards you can't play are dimmed, with a note explaining why. Hazards and safeties appear on the TV with a sound effect. It uses the full 106-card deck and standard rules.

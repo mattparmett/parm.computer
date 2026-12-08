@@ -5,4 +5,4 @@ platforms: [Mac]
 order: 21
 ---
 
-PodSync is a Mac menu-bar app that keeps a classic iPod stocked with podcasts. Import subscriptions from an OPML file, and whenever the iPod is plugged in, PodSync downloads new episodes from the feeds and copies them over.
+A Mac menu-bar app that puts podcasts on a classic iPod. It imports subscriptions from an OPML file. When the iPod is plugged in, it downloads new episodes and copies them over.

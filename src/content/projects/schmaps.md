@@ -6,6 +6,6 @@ icon: /icons/schmaps.png
 order: 2
 ---
 
-Schmaps started as a data pipeline that turned a Google Maps "Want to go" export of more than 3,000 places into an enriched SQLite database, and grew into an iPhone and Mac app with its own sync server.
+An iPhone and Mac app for my saved places, with a sync server on my home server. It started from a Google Maps export of more than 3,000 places, which I enriched with Google Places data and loaded into a SQLite database.
 
-Places live in lists that can be filtered by type, location, whether they're open now, meals served and amenities. Search mixes your saved places with Apple Maps results, and Google Maps links can be pasted or dropped onto the map to open that place. Like Gastropod, both apps keep a full offline copy and sync changes through the home server.
+Places are organized into lists and can be filtered by type, location, opening hours, meals served and amenities. Search covers saved places and Apple Maps results. Pasting a Google Maps link opens that place. Both apps keep a full offline copy and sync changes through the server.

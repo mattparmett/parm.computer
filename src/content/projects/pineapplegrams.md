@@ -8,6 +8,6 @@ icon:
 order: 30
 ---
 
-Pineapplegrams is a word race for 2 to 4 players on Apple TV. Everyone builds their own crossword grid at the same time; the TV shows every player's grid and how many tiles are left in the patch, and each player's phone browser serves as their private grid and tile rack. No app install needed.
+A word game for 2 to 4 players on Apple TV where everyone plays at once. Each player builds their own crossword grid on their phone. The TV shows every player's grid and how many tiles are left.
 
-Peel when you've used every tile, swap a tricky letter for three new ones, and when the patch runs dry, the first player to finish yells "Pineapple!" The game pauses and puts their grid on the big screen, with every word checked against a built-in dictionary, and the room decides the verdict with the remote.
+Players draw a new tile when anyone uses all of theirs, and can trade one letter for three. When the tiles run out, the first player to finish calls "Pineapple!" The game pauses, the TV shows their grid with each word checked against a dictionary, and the group decides with the remote whether it counts.

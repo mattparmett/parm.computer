@@ -6,4 +6,4 @@ icon: /icons/schweather.png
 order: 15
 ---
 
-Schweather is a minimal weather app for iPhone that shows current conditions at a glance and an extended forecast one tap away.
+A simple weather app for iPhone. It shows current conditions and an extended forecast.

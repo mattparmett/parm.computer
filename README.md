@@ -15,7 +15,7 @@ npm run preview   # serves dist/
 - `src/pages/projects/index.astro`: project list, grouped by each project's first platform.
 - `src/pages/projects/[slug].astro`: one page per project.
 - `src/content/projects/*.md`: one file per project. The filename is the URL slug. Frontmatter:
-  `title`, `tagline`, `platforms` (Home Server, iPhone, Mac, Apple TV), `status` (In service, In trials, On the bench, Archived) and `order`.
+  `title`, `tagline`, `platforms` (Home Server, iPhone, Mac, Apple TV) and `order`.
 - Cheese icon: `public/images/cheese.png` (header logo), `public/favicon-32.png`, `public/icon-192.png` and `public/apple-touch-icon.png`, all made from `assets/cheese-512.png`.
 - `src/styles/global.css`: colors and type are CSS variables at the top.
 

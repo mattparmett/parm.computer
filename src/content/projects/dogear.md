@@ -6,4 +6,4 @@ icon: /icons/dogear.png
 order: 12
 ---
 
-DogEar is a reading tracker for iPhone. It keeps a library of books with their reading status, a wishlist, tags for organizing them, and a yearly reading goal with a summary of progress. The library can be exported at any time.
+A reading tracker for iPhone. It stores books with their reading status and tags, keeps a wishlist, and tracks progress toward a yearly reading goal. The library can be exported.

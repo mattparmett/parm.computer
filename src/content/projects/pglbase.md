@@ -3,7 +3,6 @@ title: PGLBase
 tagline: A double-entry accounting app for Mac and iPhone.
 platforms: [Mac, iPhone]
 order: 22
-status: On the bench
 ---
 
-PGLBase is a personal accounting app for Mac and iPhone built on SwiftUI, SwiftData and CloudKit. It uses proper double-entry bookkeeping, with a chart of assets, liabilities, equity, income and expense accounts, and cash-flow categories for building real financial statements.
+A personal accounting app for Mac and iPhone, built with SwiftUI and SwiftData and synced through iCloud. It uses double-entry bookkeeping with asset, liability, equity, income and expense accounts, plus cash-flow categories for financial statements.

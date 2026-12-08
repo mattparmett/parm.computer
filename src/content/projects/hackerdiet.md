@@ -6,4 +6,4 @@ icon: /icons/hackerdiet.png
 order: 13
 ---
 
-HackerDiet is a weight-tracking app for iPhone inspired by John Walker's classic *The Hacker's Diet*. Daily weigh-ins bounce around, so the app smooths them into a moving-average trend line and shows that instead, which makes it clear whether things are actually heading in the right direction.
+A weight tracker for iPhone based on John Walker's *The Hacker's Diet*. Daily weights fluctuate, so the app charts a moving average and shows the trend instead of the day-to-day number.

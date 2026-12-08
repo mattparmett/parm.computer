@@ -9,8 +9,6 @@ const projects = defineCollection({
     title: z.string(),
     tagline: z.string(),
     platforms: z.array(z.enum(PLATFORMS)).min(1),
-    // Lab-speak status shown on the card.
-    status: z.enum(['In service', 'In trials', 'On the bench', 'Archived']).default('In service'),
     // App icon shown on the project card: a square image path, or the back and
     // front layers of a layered tvOS icon (stacked in CSS).
     icon: z

@@ -8,6 +8,6 @@ icon:
 order: 33
 ---
 
-The ancient Mesopotamian race game for two players on Apple TV, styled after the British Museum's board from the Royal Cemetery at Ur, with shell plaques inlaid with lapis lazuli and red limestone.
+The ancient Mesopotamian board game for two players on Apple TV. The board is styled after the one in the British Museum, found in the Royal Cemetery at Ur.
 
-Each player's phone is their dice cup and controller. Movable pieces glow, and the move button spells out what will happen: *Capture!*, *Move to rosette*, *Bear off*. The TV animates the dice and pieces and plays synthesized sounds for every rattle, knock and fanfare.
+Each player rolls the dice and moves pieces from their phone. Pieces that can move are highlighted, and the move button says what will happen, such as a capture or landing on a rosette. The TV animates the dice and pieces, with sound effects.

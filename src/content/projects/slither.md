@@ -5,6 +5,6 @@ platforms: [Home Server]
 order: 3
 ---
 
-Slither is a self-hosted replacement for TripIt. Forward a booking confirmation to its inbox and it reads the email, uses Claude to pull out the flight, hotel, train, rental car or restaurant details, and files each booking into the right trip.
+A self-hosted replacement for TripIt. I forward booking confirmation emails to its inbox. It uses Claude to extract the details of each flight, hotel, train, rental car or restaurant booking and adds it to the right trip.
 
-Trips can be browsed, edited, merged and rearranged in a web app on the home server. Past trips were imported from an old travel app so the history starts complete.
+Trips can be viewed, edited and merged in a web app on my home server. I imported my past trips from my old travel app.

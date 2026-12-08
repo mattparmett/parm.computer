@@ -33,10 +33,7 @@ const specimen = (id: string) => String(projects.findIndex((p) => p.id === id) +
               <span class="specimen">Specimen #{specimen(p.id)}</span>
               <h3>{p.data.title}</h3>
               <p>{p.data.tagline}</p>
-              <span class="meta">
-                {p.data.platforms.join(' · ')}
-                <span class={`status status-${p.data.status.toLowerCase().replaceAll(' ', '-')}`}>{p.data.status}</span>
-              </span>
+              <span class="meta">{p.data.platforms.join(' · ')}</span>
             </a>
           </li>
         ))}

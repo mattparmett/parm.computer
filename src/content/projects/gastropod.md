@@ -6,6 +6,6 @@ icon: /icons/gastropod.png
 order: 1
 ---
 
-Gastropod is a recipe manager for iPhone and Mac, backed by a small sync server running on the home server. Every recipe and photo is kept on each device, so it works offline, and changes sync back to the server when there's a connection.
+A recipe manager for iPhone and Mac. Each device keeps a full copy of the recipes and photos, so the apps work offline, and they sync through a server on my home server.
 
-Paste a link to any recipe page and the server pulls out the ingredients, directions and photo for you to review before saving. Recipes can be organized into categories, favorited, searched, sorted by total time, and scaled up or down. The iPhone app includes a share extension for saving recipes straight from Safari.
+To add a recipe, I paste a link and the server extracts the ingredients, directions and photo for me to review. Recipes can be organized into categories, favorited, searched, sorted by total time and scaled. The iPhone app has a share extension for saving recipes from Safari.

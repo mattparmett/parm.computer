@@ -274,22 +274,6 @@ h1 {
 }
 .meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 
-.status {
-  padding: 2px 8px;
-  border-radius: 999px;
-  border: 1px solid currentColor;
-  white-space: nowrap;
-}
-.status-in-service { color: #2f7d32; }
-.status-in-trials { color: #b26a00; }
-.status-on-the-bench { color: #1f62a8; }
-.status-archived { color: var(--ink-soft); }
-@media (prefers-color-scheme: dark) {
-  .status-in-service { color: #7fcf83; }
-  .status-in-trials { color: #f0b45a; }
-  .status-on-the-bench { color: #82b6ee; }
-}
-
 /* ---------- Project page ---------- */
 
 .project { max-width: 720px; padding-top: 32px; }

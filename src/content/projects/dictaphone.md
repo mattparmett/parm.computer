@@ -3,9 +3,8 @@ title: Dictaphone
 tagline: A voice notepad that writes and edits notes as you talk.
 platforms: [iPhone]
 order: 10
-status: In trials
 ---
 
-Dictaphone is a voice notepad for iPhone styled like a phone call. Start a "call", talk, and the note writes and edits itself. Say "start a grocery list: milk, eggs, bananas," then "scratch the eggs" or "organize it by supermarket aisle," and the list updates as you speak.
+A voice notepad for iPhone that works like a phone call. You start a call and talk, and the app edits the note based on what you say. "Start a grocery list: milk, eggs, bananas" creates a list. "Scratch the eggs" or "sort it by aisle" changes it.
 
-Everything runs on the phone: speech recognition uses Apple's on-device transcriber, and understanding uses Apple's on-device Foundation Models. The app answers with a short spoken line saying what it did and highlights whatever changed.
+Speech recognition and language understanding both run on the phone, using Apple's on-device models. After each change the app says what it did and highlights the edit.

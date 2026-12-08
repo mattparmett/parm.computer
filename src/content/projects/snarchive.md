@@ -6,6 +6,6 @@ icon: /icons/snarchive.png
 order: 6
 ---
 
-Snarchive regularly checks a Reddit account's saved posts and comments and copies each one into a local database, keeping the title, subreddit, author and link.
+A service that backs up my saved Reddit posts and comments. It checks the account on a schedule and copies each new item's title, subreddit, author and link into a database on my home server.
 
-Reddit only keeps a limited number of saved items, and posts get deleted. Snarchive keeps the whole history, searchable from the home server.
+Reddit caps how many saved items it keeps, and posts get deleted. This keeps a permanent copy.
